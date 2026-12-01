@@ -293,8 +293,3 @@ let _ =
   client_ops.op_client_to_option <- client_to_value;
   network.op_network_client_of_option <- (fun is_friend c ->
       as_client (value_to_client is_friend c).client_client)
-
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()
-

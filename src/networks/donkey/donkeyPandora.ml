@@ -328,11 +328,3 @@ let new_packet (kind:t) (number:int) ip1 port1 ip2 port2 data =
                 } in
               Hashtbl.add connections out_packet cnx;
               Buffer.add_string cnx.packets_out data
-              
-              
-              
-              
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()
-

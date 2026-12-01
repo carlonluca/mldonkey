@@ -19,8 +19,9 @@
 
 /*
 This file is a static placeholder used in dune builds. While the old
-make-based build was configurable, the new dune build is not, and
-everything is compiled in the final binary.
+make-based build generated this file based on build-time configuration
+options, those options are now chosen with the autoconf.py
+script, which will generate the required dune files.
 */
 
 /* config.h.  Generated from config.h.in by configure.  */

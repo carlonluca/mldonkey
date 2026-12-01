@@ -727,8 +727,3 @@ let start rt port bw_control =
   !!dht
 
 let stop dht = M.shutdown dht
-
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()
-

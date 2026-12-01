@@ -179,8 +179,3 @@ let dht_bootstrap_nodes = define_option bittorrent_section ["dht_bootstrap_nodes
     "service.ygrek.org.ua",6881;
     "router.bittorrent.com", 8991;
   ]
-
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()
-

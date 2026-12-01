@@ -248,7 +248,3 @@ let _ =
       as_server (new_server ip port).server_server
   )
 *)
-
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()

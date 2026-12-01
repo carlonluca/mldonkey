@@ -1148,9 +1148,3 @@ let parse filename f =
             raise
               (Match_failure ("src/networks/donkey/donkeyNodesDat.mlp", 11,
                  2))))
-  
-
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()
-
