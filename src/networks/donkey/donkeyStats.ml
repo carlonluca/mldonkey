@@ -292,7 +292,3 @@ let save_download_history file =
   output_string oc (Buffer.contents buf);
   close_out oc
 *)
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()
-

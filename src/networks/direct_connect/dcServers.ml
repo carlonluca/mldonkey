@@ -675,10 +675,3 @@ let _ =
     mutable op_server_low_id : ('a -> bool);
     mutable op_server_rename : ('a -> string -> unit);
 *)
-
-  
-  
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()
-

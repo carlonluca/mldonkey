@@ -307,8 +307,3 @@ let client_name () =
       ft_client_name := String2.replace_char name' ' ' '_';
     end;
   !ft_client_name
-
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()
-

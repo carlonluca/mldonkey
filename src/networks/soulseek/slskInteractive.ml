@@ -318,8 +318,3 @@ let _ =
       ) room.room_users;
       !list
   )
-  
-
-(* Dummy function to ensure this module is linked by Dune *)
-let force_link () = ()
-

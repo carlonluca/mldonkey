@@ -133,7 +133,3 @@ module Make(Proto: sig
     val cancel_recover_file : DonkeyTypes.file -> unit
     val forget_search : CommonTypes.search -> unit
   end
-
-  
-
-val force_link: unit -> unit
