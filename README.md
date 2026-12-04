@@ -1,6 +1,8 @@
 # MLDonkey: cross-platform multi-network peer-to-peer daemon
 
-<img src="icons/2026/icon_3d.webp" alt="logo" width="20%"/>
+<p align="center">
+<img src="icons/2026/icon_3d.webp" alt="logo" width="30%"/>
+</p>
 
 ## Introduction
 
